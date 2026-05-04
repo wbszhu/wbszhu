@@ -25,7 +25,7 @@
 - Single-cell sequencing technologies
 - Spatial genomics
 - Computational biology
-- Applications of deep learning in biology
+- Diabetes
 
 <!-- 
 ![Scanpy](https://img.shields.io/badge/-Scanpy-000000?style=flat-square&logo=Python&logoColor=white)
