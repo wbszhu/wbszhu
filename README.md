@@ -4,10 +4,9 @@
 
 ## About me
 - 🔬 I am a postdoc at Stanford University
-- 🧬 My current research focuses on epigenomics and single-cell omics
-- 🌱 I'm currently learning spatial genomics and deep learning techniques
-- 🔍 I'm actively seeking research opportunities in bioinformatics and computational biology
-- 📫 How to reach me: luzhang0828@gmail.com
+- 🧬 My current research focuses on integrating GWAS, epigenomics, and single-cell omics to pinpoint key regulatory elements and molecular drivers of insulin secretion in human islets.
+- 🔍 Exploring the frontiers of 3D genomics and AI-driven multi-omics to better understand the cellular architecture and molecular drivers of metabolic health.
+- 📫 How to reach me: luzhang8@stanford.edu
 
 ## Skills
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=Python&logoColor=white)
